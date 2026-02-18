@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Isabelle</title>
+
+<style> 
+    body { 
+        margin: 0;
+        padding: 0; 
+        background: linear-gradient(135deg,#ff4d6d, #ff8fab);
+        font-family: 'Segoe UI', sans-serif;
+        color: white;
+        text-align: center;
+        overflow: hidden;
+        
+    }
+
+    .container {
+        margin-top: 100px;
+        animation: fadeIn 2s ease-in-out;
+    
+    }
+
+    h1 {
+        font-size: 20px;
+        width: 70%;
+        margin: auto;
+        line-height: 1.6;
+    }
+    
+    p { 
+        font-size:  20px;
+        width: 70%;
+        margin: auto;
+        line-height: 1.6;
+    }
+
+    button {
+        margin-top: 30px;
+        padding: 12px 25px;
+        border: none;
+        border-radius: 25px;
+        background-color: white;
+        color: #ff4d6d;
+        font-size: 18px;
+        cursor: pointer;
+        transition: 0.3s;
+
+    }
+
+    button:hover {
+        background-color: #ffe3ec;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform:
+        translatey(20px); }
+        to {opacity: 1; transform:
+        translatey(0); }
+    }
+
+    .heart { 
+        position: absolute;
+        color: white;
+        font-size: 20px;
+        animation: float 6s linear infinite;
+    }
+
+    @keyframes float {
+        from { transform: translatey(100vh); 
+        opacity: 1; }
+        to { transform: translatey(-10vh);
+        opacity: 0; }
+    }
+
+
+</style>
+</head>
+
+<body>
+    <div class="container">
+        <h1> isabelle S2</h1>
+
+        <p>
+            Desde que te conheci, minha vida se tornou mais colorida e cheia de alegria.
+
+        </p>
+
+        <p>
+            Cada momento ao seu lado é um tesouro que guardo com carinho no meu coração.       
+        </p>
+
+        <p>
+            Você é a razão do meu sorriso e a luz que ilumina meus dias.
+        </p>
+        <p>
+            Eu te amo mais do que palavras podem expressar, e estou ansioso para compartilhar muitos momentos felizes juntos.
+        </p>
+
+        <button 
+        onclick="mostrarMensagem ()"> Clique aqui, meu mo </button>
+    </div>
+    <script>
+        function mostrarMensagem() {
+            alert("Eu te amo, Isabelle! Você é a melhor coisa que já aconteceu na minha vida. Mal posso esperar para passar mais momentos incríveis ao seu lado. S2");
+        }
+        function criarCoracao() {
+            const heart = document.createElement('div');
+            heart.classList.add('heart');
+            heart.style.left = Math.random() * 100 + 'vw';
+            heart.style.animationDuration = (Math.random() * 3 + 2) + 's';
+            heart.innerHTML = '❤️';
+            document.body.appendChild(heart);
+            setTimeout(() => {
+                heart.remove();
+            }, 5000);
+        }
+        setInterval(criarCoracao, 500);
+    </script>
+</body>
+
+
+
+
+
+
+
+
+</head>
+<body>
+    
+</body>
+</html>
